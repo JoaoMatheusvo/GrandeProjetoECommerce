@@ -1,0 +1,6 @@
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-gateway\src\main\java\com\example\ecommerce\gateway\util\JwtUtil.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-gateway\src\main\java\com\example\ecommerce\gateway\GatewayApplication.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-gateway\src\main\java\com\example\ecommerce\gateway\config\GatewayConfig.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-gateway\src\main\java\com\example\ecommerce\gateway\filter\JwtAuthenticationFilter.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-gateway\src\main\java\com\example\ecommerce\gateway\filter\LoggingFilter.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-gateway\src\main\java\com\example\ecommerce\gateway\exception\GlobalExceptionHandler.java

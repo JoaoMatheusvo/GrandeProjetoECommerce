@@ -1,0 +1,34 @@
+spring:
+  application:
+    name: ecommerce-discovery
+
+server:
+  port: 8761
+
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    # O servidor Eureka não precisa se registrar em si mesmo
+    register-with-eureka: false
+    fetch-registry: false
+    service-url:
+      defaultZone: http://${eureka.instance.hostname}:${server.port}/eureka/
+  server:
+    # Desabilita o self-preservation mode para desenvolvimento
+    enable-self-preservation: false
+    # Intervalo de renovação de heartbeat (em segundos)
+    renewal-percent-threshold: 0.85
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+logging:
+  level:
+    com.netflix.eureka: INFO
+    com.netflix.discovery: INFO
+    org.springframework.cloud: DEBUG
+

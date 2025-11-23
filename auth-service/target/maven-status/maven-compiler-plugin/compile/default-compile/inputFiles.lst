@@ -1,0 +1,14 @@
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\controller\AuthController.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\dto\AuthResponse.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\dto\LoginRequest.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\AuthApplication.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\config\StartupDataLoader.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\dto\RegisterRequest.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\util\JwtUtil.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\service\UserService.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\repository\UserRepository.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\exception\GlobalExceptionHandler.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\config\SecurityConfig.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\model\Role.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\model\User.java
+C:\Users\joaom\Downloads\ecommerce-java21-20251118T180735Z-1-001\ecommerce-java21\ecommerce\ecommerce-auth\src\main\java\com\example\ecommerce\auth\service\AuthService.java

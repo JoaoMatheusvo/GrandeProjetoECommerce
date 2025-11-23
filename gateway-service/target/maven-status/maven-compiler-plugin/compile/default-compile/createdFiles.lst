@@ -1,0 +1,6 @@
+com\example\ecommerce\gateway\GatewayApplication.class
+com\example\ecommerce\gateway\filter\LoggingFilter.class
+com\example\ecommerce\gateway\config\GatewayConfig.class
+com\example\ecommerce\gateway\exception\GlobalExceptionHandler.class
+com\example\ecommerce\gateway\util\JwtUtil.class
+com\example\ecommerce\gateway\filter\JwtAuthenticationFilter.class

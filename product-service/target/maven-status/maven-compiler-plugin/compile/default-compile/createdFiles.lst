@@ -1,0 +1,7 @@
+com\example\ecommerce\product\controller\ProductController.class
+com\example\ecommerce\product\model\Product$ProductBuilder.class
+com\example\ecommerce\product\service\ProductService.class
+com\example\ecommerce\product\repository\ProductRepository.class
+com\example\ecommerce\product\ProductApplication.class
+com\example\ecommerce\product\config\StartupDataLoader.class
+com\example\ecommerce\product\model\Product.class

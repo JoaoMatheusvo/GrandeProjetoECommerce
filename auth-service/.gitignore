@@ -1,0 +1,6 @@
+# Arquivos de banco de dados H2
+data/
+*.mv.db
+*.trace.db
+*.lock.db
+

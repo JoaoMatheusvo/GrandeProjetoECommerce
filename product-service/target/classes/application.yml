@@ -1,0 +1,57 @@
+spring:
+  application:
+    name: ecommerce-product
+  datasource:
+    url: jdbc:h2:file:./data/productdb;AUTO_SERVER=TRUE;DB_CLOSE_DELAY=-1
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+server:
+  port: 8082
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    # Configurações de registro
+    register-with-eureka: true
+    fetch-registry: true
+    # Intervalo de renovação (em segundos)
+    lease-renewal-interval-in-seconds: 30
+    # Tempo de expiração do lease (em segundos)
+    lease-expiration-duration-in-seconds: 90
+  instance:
+    # Nome da instância
+    instance-id: ${spring.application.name}:${server.port}
+    # Preferir IP ao invés de hostname
+    prefer-ip-address: true
+    # Status page URL
+    status-page-url-path: /actuator/info
+    # Health check URL
+    health-check-url-path: /actuator/health
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    com.example.ecommerce.product: DEBUG
+    com.netflix.discovery: INFO
+
